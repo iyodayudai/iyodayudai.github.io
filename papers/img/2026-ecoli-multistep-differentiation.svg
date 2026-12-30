@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 548" width="520" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif" font-size="13" fill="#212529">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#495057" stroke-width="1.5"/></marker></defs>
+<rect width="420" height="548" fill="#fff"/>
+<g stroke-width="1.5"><rect x="125" y="8" width="170" height="36" rx="8" fill="#f1f3f5" stroke="#868e96"/><rect x="5" y="116" width="198" height="86" rx="8" fill="#ebfbee" stroke="#2f9e44"/><rect x="217" y="116" width="198" height="86" rx="8" fill="#e7f5ff" stroke="#1971c2"/><rect x="217" y="284" width="198" height="86" rx="8" fill="#fff0f0" stroke="#e03131"/><rect x="217" y="452" width="198" height="86" rx="8" fill="#fff9db" stroke="#e8a500"/></g>
+<g stroke="#495057" stroke-width="1.5" fill="none" marker-end="url(#a)"><path d="M180 44L108 112"/><path d="M240 44L312 112"/><path d="M60 202V327H213" marker-end="url(#a)"/><path d="M316 202V280" stroke-dasharray="5 4"/><path d="M316 370V448" stroke-dasharray="5 4"/></g>
+<g text-anchor="middle"><text x="210" y="31" font-weight="700">分岐前の細胞</text>
+<text x="210" y="84" font-weight="700" font-size="14">① 分岐</text><text x="210" y="102">安定</text>
+<text x="104" y="139" font-weight="700" font-size="14">送信細胞「緑」</text><text x="104" y="164">制御・信号：LacI、LuxI</text><text x="104" y="186">蛍光：GFP</text>
+<text x="316" y="136" font-weight="700" font-size="14">受信細胞「青」</text><text x="316" y="155">制御・信号：</text><text x="316" y="172">TetR、LuxR、CinR</text><text x="316" y="192">蛍光：mCerulean</text>
+<text x="316" y="307" font-weight="700" font-size="14">受信細胞「青＋赤」</text><text x="316" y="332">加わる信号：CinI</text><text x="316" y="354">加わる蛍光：mCherry</text>
+<text x="316" y="475" font-weight="700" font-size="14">受信細胞「青＋赤＋黄」</text><text x="316" y="500">加わる制御・信号：なし</text><text x="316" y="522">加わる蛍光：mCitrine</text></g>
+<g text-anchor="end"><text x="306" y="236" font-weight="700" font-size="14">② 送信細胞の近くだけ</text><text x="306" y="256">可逆</text><text x="306" y="404" font-weight="700" font-size="14">③ 信号分子2を自ら感知</text><text x="306" y="424">（CinIが合成）可逆</text></g>
+<text x="70" y="299">信号分子1</text><text x="70" y="317">（LuxIが合成）</text>
+<text x="8" y="480">実線の分岐：安定</text><text x="8" y="500">破線：可逆な変化</text>
+</svg>
