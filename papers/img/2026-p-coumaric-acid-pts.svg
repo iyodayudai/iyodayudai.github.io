@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 772" width="1020" height="772" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#444"/>
+    </marker>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#c62828"/>
+    </marker>
+    <marker id="arg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2e7d32"/>
+    </marker>
+  </defs>
+  <rect width="1020" height="772" fill="#ffffff"/>
+
+  <!-- ===== Panel A ===== -->
+  <rect x="16" y="16" width="414" height="740" rx="10" fill="#f7f9fb" stroke="#d3dce3"/>
+  <text x="36" y="48" font-size="18" font-weight="bold" fill="#1b3a57">A. ねらい（PEP を節約する）</text>
+
+  <rect x="36" y="76" width="110" height="40" rx="6" fill="#fff" stroke="#8aa0b0"/>
+  <text x="91" y="101" font-size="15" text-anchor="middle" fill="#222">グルコース</text>
+  <line x1="146" y1="96" x2="224" y2="96" stroke="#444" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="185" y="86" font-size="13" text-anchor="middle" fill="#444">PTS</text>
+  <rect x="226" y="76" width="86" height="40" rx="6" fill="#fff" stroke="#8aa0b0"/>
+  <text x="269" y="101" font-size="15" text-anchor="middle" fill="#222">G6P</text>
+
+  <line x1="185" y1="150" x2="185" y2="112" stroke="#c62828" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="123" y="152" width="124" height="34" rx="6" fill="#fdecea" stroke="#e09a95"/>
+  <text x="185" y="175" font-size="14" text-anchor="middle" fill="#8e2420">PEP を1分子消費</text>
+  <line x1="247" y1="169" x2="300" y2="169" stroke="#c62828" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="306" y="174" font-size="13" fill="#8e2420">ピルビン酸へ</text>
+
+  <rect x="36" y="226" width="74" height="38" rx="6" fill="#fff" stroke="#8aa0b0"/>
+  <text x="73" y="250" font-size="15" text-anchor="middle" fill="#222">PEP</text>
+  <text x="122" y="250" font-size="17" text-anchor="middle" fill="#444">+</text>
+  <rect x="134" y="226" width="74" height="38" rx="6" fill="#fff" stroke="#8aa0b0"/>
+  <text x="171" y="250" font-size="15" text-anchor="middle" fill="#222">E4P</text>
+  <line x1="210" y1="245" x2="258" y2="245" stroke="#444" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="234" y="235" font-size="12" text-anchor="middle" fill="#444">DAHPS</text>
+  <rect x="260" y="226" width="82" height="38" rx="6" fill="#fff" stroke="#8aa0b0"/>
+  <text x="301" y="250" font-size="15" text-anchor="middle" fill="#222">DAHP</text>
+  <line x1="301" y1="266" x2="301" y2="300" stroke="#444" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="315" y="288" font-size="12" fill="#666">シキミ酸経路</text>
+  <rect x="236" y="302" width="132" height="38" rx="6" fill="#eaf4ec" stroke="#89b89a"/>
+  <text x="302" y="326" font-size="15" text-anchor="middle" fill="#1e4d2b">芳香族化合物へ</text>
+
+  <text x="36" y="384" font-size="14" fill="#333">PEP は芳香族経路の出発基質だが、大腸菌では</text>
+  <text x="36" y="406" font-size="14" fill="#333">その約半分が糖の取り込み（PTS）に使われる。</text>
+  <rect x="36" y="426" width="358" height="94" rx="8" fill="#eef5fb" stroke="#9cc0dd"/>
+  <text x="52" y="452" font-size="14" fill="#15405f">そこで PTS を壊し、PEP を使わない取り込み</text>
+  <text x="52" y="476" font-size="14" fill="#15405f">（促進拡散型の Glf ＋ ATP を使う Glk）に</text>
+  <text x="52" y="500" font-size="14" fill="#15405f">替えれば、PEP が温存されるはず、と考える。</text>
+
+  <text x="36" y="568" font-size="14" font-weight="bold" fill="#1b3a57">結果として起きたこと</text>
+  <text x="36" y="596" font-size="13.5" fill="#333">・PTS を壊す（PEP 温存）だけなら、フラスコでは</text>
+  <text x="48" y="616" font-size="13.5" fill="#333">　狙いどおり生産が上がった。ただし増殖は半減。</text>
+  <text x="36" y="642" font-size="13.5" fill="#333">・取り込みを Glf・Glk で補うと、増殖は戻ったが</text>
+  <text x="48" y="662" font-size="13.5" fill="#333">　生産は下がった。</text>
+  <text x="36" y="688" font-size="13.5" fill="#333">・高密度の流加培養では、PTS を残した株の方が</text>
+  <text x="48" y="708" font-size="13.5" fill="#333">　4倍近く多く作った。</text>
+
+  <!-- ===== Panel B ===== -->
+  <rect x="446" y="16" width="558" height="420" rx="10" fill="#fcf8f7" stroke="#e3d3d0"/>
+  <text x="466" y="48" font-size="18" font-weight="bold" fill="#5e2320">B. フラスコ培養での比較</text>
+
+  <rect x="466" y="70" width="518" height="72" rx="8" fill="#fff" stroke="#c9b7b4"/>
+  <text x="482" y="94" font-size="14" fill="#222">① CA8（PTS あり・親株）</text>
+  <text x="482" y="118" font-size="12.5" fill="#666">PEP の約半分が糖の取り込みに回る</text>
+  <text x="900" y="112" font-size="20" text-anchor="middle" font-weight="bold" fill="#444">694 mg/L</text>
+
+  <line x1="700" y1="144" x2="700" y2="168" stroke="#2e7d32" stroke-width="2.5" marker-end="url(#arg)"/>
+  <text x="714" y="162" font-size="12.5" fill="#2e7d32">ptsG・crr を欠失　＋31.4%</text>
+
+  <rect x="466" y="170" width="518" height="86" rx="8" fill="#eaf4ec" stroke="#89b89a"/>
+  <text x="482" y="194" font-size="14" fill="#1e4d2b">② CA10（PTS 欠失）</text>
+  <text x="482" y="216" font-size="12.5" fill="#3b6b4b">PEP は温存されるが、糖消費は 56%、OD は 57% 減</text>
+  <text x="482" y="238" font-size="12" fill="#3b6b4b">著者の解釈：PEP が回るうえ、増殖が遅れて副産物の蓄積も減った</text>
+  <text x="900" y="212" font-size="20" text-anchor="middle" font-weight="bold" fill="#1e4d2b">911 mg/L</text>
+
+  <line x1="700" y1="258" x2="700" y2="282" stroke="#c62828" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="714" y="276" font-size="12.5" fill="#8e2420">Glf・Glk を導入　−38.8%</text>
+
+  <rect x="466" y="284" width="518" height="86" rx="8" fill="#fdecea" stroke="#e09a95"/>
+  <text x="482" y="308" font-size="14" fill="#8e2420">③ CA12（② ＋ Glf・Glk）</text>
+  <text x="482" y="330" font-size="12.5" fill="#8e2420">取り込みは 78%、OD は 69% まで回復</text>
+  <text x="482" y="352" font-size="12" fill="#8e2420">著者の解釈：Glk が ATP を使うため、エネルギー代謝の再配分が起きた</text>
+  <text x="900" y="326" font-size="20" text-anchor="middle" font-weight="bold" fill="#8e2420">558 mg/L</text>
+
+  <text x="466" y="400" font-size="13.5" fill="#444">PEP を温存する改変そのものは効いた。効かなかったのは、その副作用を</text>
+  <text x="466" y="420" font-size="13.5" fill="#444">別の取り込み系で埋め合わせようとした部分である。</text>
+
+  <!-- ===== Panel C ===== -->
+  <rect x="446" y="452" width="558" height="304" rx="10" fill="#f6f7f9" stroke="#d3dce3"/>
+  <text x="466" y="484" font-size="18" font-weight="bold" fill="#1b3a57">C. 5 L 流加培養では逆転する</text>
+
+  <rect x="466" y="506" width="250" height="110" rx="8" fill="#eaf4ec" stroke="#89b89a"/>
+  <text x="482" y="530" font-size="14" fill="#1e4d2b">CA8（PTS あり）</text>
+  <text x="591" y="568" font-size="26" text-anchor="middle" font-weight="bold" fill="#1e4d2b">9.61 g/L</text>
+  <text x="591" y="596" font-size="12.5" text-anchor="middle" fill="#3b6b4b">最大 OD 100</text>
+
+  <rect x="734" y="506" width="250" height="110" rx="8" fill="#fdecea" stroke="#e09a95"/>
+  <text x="750" y="530" font-size="14" fill="#8e2420">CA10（PTS 欠失）</text>
+  <text x="859" y="568" font-size="26" text-anchor="middle" font-weight="bold" fill="#8e2420">2.61 g/L</text>
+  <text x="859" y="596" font-size="12.5" text-anchor="middle" fill="#8e2420">最大 OD 40</text>
+
+  <rect x="466" y="634" width="518" height="100" rx="8" fill="#fdf4ec" stroke="#dcb998"/>
+  <text x="482" y="660" font-size="13.5" fill="#5e3a18">糖の取り込みが遅く高密度にできないうえ、酸性の代謝物が減って培地の</text>
+  <text x="482" y="682" font-size="13.5" fill="#5e3a18">pH が上がり、産物が酸化して褐変し、さらに増殖と生産を抑えた。</text>
+  <text x="482" y="710" font-size="13" fill="#7a5a36">同じ改変が、培養の規模と様式によって有利にも不利にもなる。</text>
+
+  <text x="466" y="752" font-size="11.5" fill="#777">※ 大腸菌でのカフェ酸（p-クマル酸の下流産物）生産の報告による。</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5Mjc5NDI3Yi0wZjJkLTQ2NTAtYjk4ZS1mZjAyZDI4ZDkzYzUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaMuR4DHCvKj/eWXcrUBcwjsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0MDFmYTUyZi0zYjdjLTQxMTMtOTc5ZS1lNGU1OTI5NGVhZDBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNox+uQBI6CO5n7VWJBudLeHwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggQCFEQikHnQPRslOuh0nHkRPhCD65PAlZiwIXxsJ28yekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFwRzF+7+1OVMwplAkwSrrkAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILdEmKyfkfYyynCdycf/pF7lklv/IsZBsETV/GIjOAx5ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSKTZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjkyNzk0MjdiLTBmMmQtNDY1MC1iOThlLWZmMDJkMjhkOTNjNS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQ3Y2M2MjI1LTgwYTMtNGRkZi05MjY5LWFmOGE4OGM2ZjkxMnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBAIURCKQedA9GyU66HSceRE+EIPrk8CVmLAhfGwnbzJ6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggrfjEFofxAO3uc8aR7Wp+daxUH++J3iYjoWXIR/KMyySiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggn/U4Zf8M7LjM0YC1AMDhEhuQgsBqmOY3r3ZE1K8jDz10Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQI9B58coYxz8/wScv+QokPfz3kNdhqjJmbbymwoMLolvndcVZVWxykPp5PADn1IcLafpIXRteqAhGaiwYekL4yk=</c2pa:manifest></metadata></svg>
