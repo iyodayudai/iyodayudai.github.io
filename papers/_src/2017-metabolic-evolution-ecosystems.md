@@ -2,10 +2,9 @@
 headline: 海洋微生物の代謝進化と、生態系の自己組織化
 title: Metabolic evolution and the self-organization of ecosystems
 authors: Braakman R, Follows MJ, Chisholm SW
-journal: Proceedings of the National Academy of Sciences of the United States of America
-published: 2017年4月
+journal: PNAS
+published: 2017-03-27
 doi: 10.1073/pnas.1619573114
-read: 2026-12-29
 ---
 ## ひとことで
 海洋のシアノバクテリアProchlorococcusと従属栄養細菌SAR11の代謝進化を復元し、それが生態系のバイオマスを増大させ、地球環境をも変えた可能性を論じた研究です。地球環境への影響は、検証途上の仮説です。

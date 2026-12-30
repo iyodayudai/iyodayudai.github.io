@@ -3,9 +3,8 @@ headline: 熱水環境下で、鉱物の存在は化学反応や分子をどこ�
 title: Hydrothermal minerals expand the accessible prebiotic chemical space: Insights from computational reaction networks
 authors: Chunjiang Li ほか
 journal: PNAS Nexus
-published: 2026年12月
+published: 2026-11-23
 doi: 10.1093/pnasnexus/pgag405
-read: 2026-12-30
 ---
 ## ひとことで
 硫化鉱物が促す反応を考慮すると、生命以前の化学で到達しうる分子と経路が大きく増えることを、計算機上の反応ネットワークで示した論文。

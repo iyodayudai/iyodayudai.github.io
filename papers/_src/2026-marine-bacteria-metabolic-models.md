@@ -2,10 +2,9 @@
 headline: 海洋従属栄養細菌のゲノムスケール代謝モデルと、海洋生物地球化学モデルの結合
 title: Metabolic network modeling of heterotrophic bacteria for ocean biogeochemistry
 authors: Kim HHほか
-journal: Proceedings of the National Academy of Sciences of the United States of America
-published: 2026年12月
+journal: PNAS
+published: 2026-12-04
 doi: 10.1073/pnas.2600085123
-read: 2026-12-29
 ---
 ## ひとことで
 海洋従属栄養細菌のゲノムスケール代謝モデルを、地球規模の物質循環モデルと双方向につなぐ枠組みを提案する、Perspective論文です。
