@@ -1,0 +1,37 @@
+/* 論文読み (papers.html, papers/*.html) */
+.papers {
+    font-family: 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+    line-height: 1.8;
+}
+.papers p { margin: 0 0 1em; font-size: 1rem; line-height: 1.8; }
+.papers h2, .papers h3 { font-family: inherit; }
+.papers h2 { margin: 3.5rem 0 1rem; font-size: 1.6rem; line-height: 1.4; }
+.papers h3 { margin: 0 0 .4rem; font-family: 'Open Sans', sans-serif; font-size: 1.15rem; line-height: 1.45; overflow-wrap: anywhere; }
+.papers section { scroll-margin-top: 5rem; }
+.papers a { text-decoration: underline; text-underline-offset: .2em; }
+.papers .papers-meta, .papers .papers-note { color: #5c636a; font-size: .9rem; }
+.papers-tag { margin-left: .5em; padding: .1em .5em; border: 1px solid currentColor; border-radius: .25rem; font-size: .8rem; white-space: nowrap; }
+
+/* 論文の一覧 */
+.papers-list { margin: 2rem 0; padding: 0; list-style: none; }
+.papers-list > li { padding: 1.5rem 0; border-top: 1px solid #dee2e6; }
+.papers-list > li:last-child { border-bottom: 1px solid #dee2e6; }
+.papers-list p { margin: .5rem 0 0; }
+.papers .papers-item { font-size: 1.25rem; font-weight: 700; line-height: 1.5; text-decoration: none; }
+.papers .papers-item:hover { text-decoration: underline; }
+
+/* 論文ごとのページ */
+.papers-cite { margin: 0 0 2rem; padding: 1.25rem 1.5rem; background: rgba(0, 0, 0, .04); }
+.papers-cite p { margin: 0; overflow-wrap: anywhere; }
+.papers-cite .papers-meta { margin-top: .5rem; }
+.papers-lead p { font-size: 1.15rem; font-weight: 700; }
+.papers ul { margin: 0 0 1em; padding-left: 1.3em; font-size: 1rem; }
+.papers .papers-note { margin-top: 3rem; }
+.papers-pager { display: flex; flex-direction: column; gap: .5rem; margin: 3rem 0; padding-top: 1.5rem; border-top: 1px solid #dee2e6; font-size: 1rem; }
+
+/* ヘッダー: スマートフォンでメニューに隠れないようにし、見出しを小さくする */
+header.masthead.papers-masthead { padding-top: calc(57px + 2.5rem); padding-bottom: 2.5rem; margin-bottom: 2.5rem; }
+header.masthead.papers-masthead .site-heading h1 { font-size: clamp(1.35rem, 6vw, 2.5rem); line-height: 1.3; text-wrap: balance; }
+@media (min-width: 992px) {
+    header.masthead.papers-masthead { padding-top: 9rem; padding-bottom: 6rem; }
+}
