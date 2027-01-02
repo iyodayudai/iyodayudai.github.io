@@ -1,0 +1,295 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 1384' role='img' aria-label='説の違いは、回路が閉じていたかどうかに表れる' font-size='11.5' font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Noto Sans JP', sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width='760' height='1384' fill='#ffffff'/>
+<defs><marker id='on-arrow' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='9' markerHeight='9' markerUnits='userSpaceOnUse' orient='auto-start-reverse'><path d='M0 0L10 5L0 10z' fill='#0969da'/></marker><marker id='mid-arrow' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='9' markerHeight='9' markerUnits='userSpaceOnUse' orient='auto-start-reverse'><path d='M0 0L10 5L0 10z' fill='#9a6700'/></marker><marker id='off-arrow' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' markerUnits='userSpaceOnUse' orient='auto-start-reverse'><path d='M0 0L10 5L0 10z' fill='#8c959f'/></marker></defs>
+<text x='24' y='28' font-size='15' font-weight='600' fill='#1f2328'>説の違いは、回路が閉じていたかどうかに表れる</text>
+<g transform='translate(24 52)'>
+<path d='M224 60H50V111' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M224 74H76V111' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M62 137V159' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3' marker-end='url(#off-arrow)'/>
+<path d='M62 185V207' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3' marker-end='url(#off-arrow)'/>
+<path d='M62 233V255' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3' marker-end='url(#off-arrow)'/>
+<path d='M62 281V303' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3' marker-end='url(#off-arrow)'/>
+<path d='M62 329V351' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3' marker-end='url(#off-arrow)'/>
+<path d='M120 364H224' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3' marker-end='url(#off-arrow)'/>
+<path d='M282 351V329' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3' marker-end='url(#off-arrow)'/>
+<path d='M282 303V281' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3' marker-end='url(#off-arrow)'/>
+<path d='M282 255V233' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3' marker-end='url(#off-arrow)'/>
+<path d='M282 207V185' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3' marker-end='url(#off-arrow)'/>
+<path d='M282 159V124H120' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3' marker-end='url(#off-arrow)'/>
+<path d='M172 124V220H120' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3' marker-end='url(#off-arrow)'/>
+<rect x='224' y='54' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='111' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='159' width='116' height='26' rx='6' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3'/>
+<rect x='4' y='207' width='116' height='26' rx='6' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3'/>
+<rect x='4' y='255' width='116' height='26' rx='6' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3'/>
+<rect x='4' y='303' width='116' height='26' rx='6' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3'/>
+<rect x='4' y='351' width='116' height='26' rx='6' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3'/>
+<rect x='224' y='351' width='116' height='26' rx='6' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3'/>
+<rect x='224' y='303' width='116' height='26' rx='6' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3'/>
+<rect x='224' y='255' width='116' height='26' rx='6' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3'/>
+<rect x='224' y='207' width='116' height='26' rx='6' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3'/>
+<rect x='224' y='159' width='116' height='26' rx='6' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3'/>
+<text x='282' y='71' text-anchor='middle' fill='#1f2328'>CO₂</text>
+<text x='62' y='128' text-anchor='middle' fill='#1f2328'>アセチルCoA</text>
+<text x='62' y='176' text-anchor='middle' fill='#57606a'>ピルビン酸</text>
+<text x='62' y='224' text-anchor='middle' fill='#57606a'>オキサロ酢酸</text>
+<text x='62' y='272' text-anchor='middle' fill='#57606a'>リンゴ酸</text>
+<text x='62' y='320' text-anchor='middle' fill='#57606a'>フマル酸</text>
+<text x='62' y='368' text-anchor='middle' fill='#57606a'>コハク酸</text>
+<text x='282' y='368' text-anchor='middle' fill='#57606a'>α-ケトグルタル酸</text>
+<text x='282' y='320' text-anchor='middle' fill='#57606a'>オキサロコハク酸</text>
+<text x='282' y='272' text-anchor='middle' fill='#57606a'>イソクエン酸</text>
+<text x='282' y='224' text-anchor='middle' fill='#57606a'>アコニット酸</text>
+<text x='282' y='176' text-anchor='middle' fill='#57606a'>クエン酸</text>
+<text x='150' y='54' text-anchor='middle' font-size='11' fill='#57606a'>メチル枝（ギ酸を経る）</text>
+<text x='154' y='89' text-anchor='middle' font-size='11' fill='#57606a'>カルボニル枝（COを経る）</text>
+<text x='71' y='152' font-size='11' fill='#57606a'>1 CO₂固定</text>
+<text x='71' y='200' font-size='11' fill='#57606a'>2 CO₂固定</text>
+<text x='71' y='248' font-size='11' fill='#57606a'>3 還元</text>
+<text x='71' y='296' font-size='11' fill='#57606a'>4 脱水</text>
+<text x='71' y='344' font-size='11' fill='#57606a'>5 還元</text>
+<text x='291' y='344' font-size='11' fill='#57606a'>7 CO₂固定</text>
+<text x='291' y='296' font-size='11' fill='#57606a'>8 還元</text>
+<text x='291' y='248' font-size='11' fill='#57606a'>9 脱水</text>
+<text x='291' y='200' font-size='11' fill='#57606a'>10 水和</text>
+<text x='172' y='356' text-anchor='middle' font-size='11' fill='#57606a'>6 CO₂固定</text>
+<text x='228' y='118' text-anchor='middle' font-size='11' fill='#57606a'>11 切断</text>
+</g>
+<g transform='translate(388 52)'>
+<path d='M224 60H50V111' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M224 74H76V111' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M62 137V159' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M62 185V207' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M62 233V255' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M62 281V303' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M62 329V351' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M120 364H224' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M282 351V329' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3' marker-end='url(#off-arrow)'/>
+<path d='M282 303V281' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3' marker-end='url(#off-arrow)'/>
+<path d='M282 255V233' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3' marker-end='url(#off-arrow)'/>
+<path d='M282 207V185' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3' marker-end='url(#off-arrow)'/>
+<path d='M282 159V124H120' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3' marker-end='url(#off-arrow)'/>
+<path d='M172 124V220H120' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3' marker-end='url(#off-arrow)'/>
+<rect x='224' y='54' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='111' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='159' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='207' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='255' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='303' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='351' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='224' y='351' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='224' y='303' width='116' height='26' rx='6' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3'/>
+<rect x='224' y='255' width='116' height='26' rx='6' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3'/>
+<rect x='224' y='207' width='116' height='26' rx='6' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3'/>
+<rect x='224' y='159' width='116' height='26' rx='6' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3'/>
+<text x='282' y='71' text-anchor='middle' fill='#1f2328'>CO₂</text>
+<text x='62' y='128' text-anchor='middle' fill='#1f2328'>アセチルCoA</text>
+<text x='62' y='176' text-anchor='middle' fill='#1f2328'>ピルビン酸</text>
+<text x='62' y='224' text-anchor='middle' fill='#1f2328'>オキサロ酢酸</text>
+<text x='62' y='272' text-anchor='middle' fill='#1f2328'>リンゴ酸</text>
+<text x='62' y='320' text-anchor='middle' fill='#1f2328'>フマル酸</text>
+<text x='62' y='368' text-anchor='middle' fill='#1f2328'>コハク酸</text>
+<text x='282' y='368' text-anchor='middle' fill='#1f2328'>α-ケトグルタル酸</text>
+<text x='282' y='320' text-anchor='middle' fill='#57606a'>オキサロコハク酸</text>
+<text x='282' y='272' text-anchor='middle' fill='#57606a'>イソクエン酸</text>
+<text x='282' y='224' text-anchor='middle' fill='#57606a'>アコニット酸</text>
+<text x='282' y='176' text-anchor='middle' fill='#57606a'>クエン酸</text>
+<text x='150' y='54' text-anchor='middle' font-size='11' fill='#57606a'>メチル枝（ギ酸を経る）</text>
+<text x='154' y='89' text-anchor='middle' font-size='11' fill='#57606a'>カルボニル枝（COを経る）</text>
+<text x='71' y='152' font-size='11' fill='#57606a'>1 CO₂固定</text>
+<text x='71' y='200' font-size='11' fill='#57606a'>2 CO₂固定</text>
+<text x='71' y='248' font-size='11' fill='#57606a'>3 還元</text>
+<text x='71' y='296' font-size='11' fill='#57606a'>4 脱水</text>
+<text x='71' y='344' font-size='11' fill='#57606a'>5 還元</text>
+<text x='291' y='344' font-size='11' fill='#57606a'>7 CO₂固定</text>
+<text x='291' y='296' font-size='11' fill='#57606a'>8 還元</text>
+<text x='291' y='248' font-size='11' fill='#57606a'>9 脱水</text>
+<text x='291' y='200' font-size='11' fill='#57606a'>10 水和</text>
+<text x='172' y='356' text-anchor='middle' font-size='11' fill='#57606a'>6 CO₂固定</text>
+<text x='228' y='118' text-anchor='middle' font-size='11' fill='#57606a'>11 切断</text>
+</g>
+<g transform='translate(24 500)'>
+<path d='M224 60H50V111' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M224 74H76V111' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M62 137V159' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M62 185V207' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M62 233V255' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M62 281V303' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M62 329V351' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M120 364H224' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M282 351V329' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M282 303V281' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M282 255V233' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M282 207V185' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M282 159V124H120' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M172 124V220H120' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<rect x='224' y='54' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='111' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='159' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='207' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='255' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='303' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='351' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='224' y='351' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='224' y='303' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='224' y='255' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='224' y='207' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='224' y='159' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<text x='282' y='71' text-anchor='middle' fill='#1f2328'>CO₂</text>
+<text x='62' y='128' text-anchor='middle' fill='#1f2328'>アセチルCoA</text>
+<text x='62' y='176' text-anchor='middle' fill='#1f2328'>ピルビン酸</text>
+<text x='62' y='224' text-anchor='middle' fill='#1f2328'>オキサロ酢酸</text>
+<text x='62' y='272' text-anchor='middle' fill='#1f2328'>リンゴ酸</text>
+<text x='62' y='320' text-anchor='middle' fill='#1f2328'>フマル酸</text>
+<text x='62' y='368' text-anchor='middle' fill='#1f2328'>コハク酸</text>
+<text x='282' y='368' text-anchor='middle' fill='#1f2328'>α-ケトグルタル酸</text>
+<text x='282' y='320' text-anchor='middle' fill='#1f2328'>オキサロコハク酸</text>
+<text x='282' y='272' text-anchor='middle' fill='#1f2328'>イソクエン酸</text>
+<text x='282' y='224' text-anchor='middle' fill='#1f2328'>アコニット酸</text>
+<text x='282' y='176' text-anchor='middle' fill='#1f2328'>クエン酸</text>
+<text x='150' y='54' text-anchor='middle' font-size='11' fill='#57606a'>メチル枝（ギ酸を経る）</text>
+<text x='154' y='89' text-anchor='middle' font-size='11' fill='#57606a'>カルボニル枝（COを経る）</text>
+<text x='71' y='152' font-size='11' fill='#57606a'>1 CO₂固定</text>
+<text x='71' y='200' font-size='11' fill='#57606a'>2 CO₂固定</text>
+<text x='71' y='248' font-size='11' fill='#57606a'>3 還元</text>
+<text x='71' y='296' font-size='11' fill='#57606a'>4 脱水</text>
+<text x='71' y='344' font-size='11' fill='#57606a'>5 還元</text>
+<text x='291' y='344' font-size='11' fill='#57606a'>7 CO₂固定</text>
+<text x='291' y='296' font-size='11' fill='#57606a'>8 還元</text>
+<text x='291' y='248' font-size='11' fill='#57606a'>9 脱水</text>
+<text x='291' y='200' font-size='11' fill='#57606a'>10 水和</text>
+<text x='172' y='356' text-anchor='middle' font-size='11' fill='#57606a'>6 CO₂固定</text>
+<text x='228' y='118' text-anchor='middle' font-size='11' fill='#57606a'>11 切断</text>
+</g>
+<g transform='translate(388 500)'>
+<path d='M224 60H50V111' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3' marker-end='url(#off-arrow)'/>
+<path d='M224 74H76V111' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3' marker-end='url(#off-arrow)'/>
+<path d='M62 137V159' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M62 185V207' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M62 233V255' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M62 281V303' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M62 329V351' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M120 364H224' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M282 351V329' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M282 303V281' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M282 255V233' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M282 207V185' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M282 159V124H120' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M172 124V220H120' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<rect x='224' y='54' width='116' height='26' rx='6' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3'/>
+<rect x='4' y='111' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='159' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='207' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='255' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='303' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='351' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='224' y='351' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='224' y='303' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='224' y='255' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='224' y='207' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='224' y='159' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<text x='282' y='71' text-anchor='middle' fill='#57606a'>CO₂</text>
+<text x='62' y='128' text-anchor='middle' fill='#1f2328'>アセチルCoA</text>
+<text x='62' y='176' text-anchor='middle' fill='#1f2328'>ピルビン酸</text>
+<text x='62' y='224' text-anchor='middle' fill='#1f2328'>オキサロ酢酸</text>
+<text x='62' y='272' text-anchor='middle' fill='#1f2328'>リンゴ酸</text>
+<text x='62' y='320' text-anchor='middle' fill='#1f2328'>フマル酸</text>
+<text x='62' y='368' text-anchor='middle' fill='#1f2328'>コハク酸</text>
+<text x='282' y='368' text-anchor='middle' fill='#1f2328'>α-ケトグルタル酸</text>
+<text x='282' y='320' text-anchor='middle' fill='#1f2328'>オキサロコハク酸</text>
+<text x='282' y='272' text-anchor='middle' fill='#1f2328'>イソクエン酸</text>
+<text x='282' y='224' text-anchor='middle' fill='#1f2328'>アコニット酸</text>
+<text x='282' y='176' text-anchor='middle' fill='#1f2328'>クエン酸</text>
+<text x='150' y='54' text-anchor='middle' font-size='11' fill='#57606a'>メチル枝（ギ酸を経る）</text>
+<text x='154' y='89' text-anchor='middle' font-size='11' fill='#57606a'>カルボニル枝（COを経る）</text>
+<text x='71' y='152' font-size='11' fill='#57606a'>1 CO₂固定</text>
+<text x='71' y='200' font-size='11' fill='#57606a'>2 CO₂固定</text>
+<text x='71' y='248' font-size='11' fill='#57606a'>3 還元</text>
+<text x='71' y='296' font-size='11' fill='#57606a'>4 脱水</text>
+<text x='71' y='344' font-size='11' fill='#57606a'>5 還元</text>
+<text x='291' y='344' font-size='11' fill='#57606a'>7 CO₂固定</text>
+<text x='291' y='296' font-size='11' fill='#57606a'>8 還元</text>
+<text x='291' y='248' font-size='11' fill='#57606a'>9 脱水</text>
+<text x='291' y='200' font-size='11' fill='#57606a'>10 水和</text>
+<text x='172' y='356' text-anchor='middle' font-size='11' fill='#57606a'>6 CO₂固定</text>
+<text x='228' y='118' text-anchor='middle' font-size='11' fill='#57606a'>11 切断</text>
+</g>
+<g transform='translate(24 948)'>
+<path d='M224 60H50V111' fill='none' stroke='#9a6700' stroke-width='2' stroke-dasharray='7 3' marker-end='url(#mid-arrow)'/>
+<path d='M224 74H76V111' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M62 137V159' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M62 185V207' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M62 233V255' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M62 281V303' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M62 329V351' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<path d='M120 364H224' fill='none' stroke='#9a6700' stroke-width='2' stroke-dasharray='7 3' marker-end='url(#mid-arrow)'/>
+<path d='M282 351V329' fill='none' stroke='#9a6700' stroke-width='2' stroke-dasharray='7 3' marker-end='url(#mid-arrow)'/>
+<path d='M282 303V281' fill='none' stroke='#9a6700' stroke-width='2' stroke-dasharray='7 3' marker-end='url(#mid-arrow)'/>
+<path d='M282 255V233' fill='none' stroke='#9a6700' stroke-width='2' stroke-dasharray='7 3' marker-end='url(#mid-arrow)'/>
+<path d='M282 207V185' fill='none' stroke='#9a6700' stroke-width='2' stroke-dasharray='7 3' marker-end='url(#mid-arrow)'/>
+<path d='M282 159V124H120' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3' marker-end='url(#off-arrow)'/>
+<path d='M172 124V220H120' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3' marker-end='url(#off-arrow)'/>
+<rect x='224' y='54' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='111' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='159' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='207' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='255' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='303' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='4' y='351' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='224' y='351' width='116' height='26' rx='6' fill='#0969da' fill-opacity='0.14' stroke='#0969da' stroke-width='1.5'/>
+<rect x='224' y='303' width='116' height='26' rx='6' fill='#9a6700' fill-opacity='0.14' stroke='#9a6700' stroke-width='1.5'/>
+<rect x='224' y='255' width='116' height='26' rx='6' fill='#9a6700' fill-opacity='0.14' stroke='#9a6700' stroke-width='1.5'/>
+<rect x='224' y='207' width='116' height='26' rx='6' fill='#9a6700' fill-opacity='0.14' stroke='#9a6700' stroke-width='1.5'/>
+<rect x='224' y='159' width='116' height='26' rx='6' fill='#9a6700' fill-opacity='0.14' stroke='#9a6700' stroke-width='1.5'/>
+<text x='282' y='71' text-anchor='middle' fill='#1f2328'>CO₂</text>
+<text x='62' y='128' text-anchor='middle' fill='#1f2328'>アセチルCoA</text>
+<text x='62' y='176' text-anchor='middle' fill='#1f2328'>ピルビン酸</text>
+<text x='62' y='224' text-anchor='middle' fill='#1f2328'>オキサロ酢酸</text>
+<text x='62' y='272' text-anchor='middle' fill='#1f2328'>リンゴ酸</text>
+<text x='62' y='320' text-anchor='middle' fill='#1f2328'>フマル酸</text>
+<text x='62' y='368' text-anchor='middle' fill='#1f2328'>コハク酸</text>
+<text x='282' y='368' text-anchor='middle' fill='#1f2328'>α-ケトグルタル酸</text>
+<text x='282' y='320' text-anchor='middle' fill='#1f2328'>オキサロコハク酸</text>
+<text x='282' y='272' text-anchor='middle' fill='#1f2328'>イソクエン酸</text>
+<text x='282' y='224' text-anchor='middle' fill='#1f2328'>アコニット酸</text>
+<text x='282' y='176' text-anchor='middle' fill='#1f2328'>クエン酸</text>
+<text x='150' y='54' text-anchor='middle' font-size='11' fill='#57606a'>メチル枝（ギ酸を経る）</text>
+<text x='154' y='89' text-anchor='middle' font-size='11' fill='#57606a'>カルボニル枝（COを経る）</text>
+<text x='71' y='152' font-size='11' fill='#57606a'>1 CO₂固定</text>
+<text x='71' y='200' font-size='11' fill='#57606a'>2 CO₂固定</text>
+<text x='71' y='248' font-size='11' fill='#57606a'>3 還元</text>
+<text x='71' y='296' font-size='11' fill='#57606a'>4 脱水</text>
+<text x='71' y='344' font-size='11' fill='#57606a'>5 還元</text>
+<text x='291' y='344' font-size='11' fill='#57606a'>7 CO₂固定</text>
+<text x='291' y='296' font-size='11' fill='#57606a'>8 還元</text>
+<text x='291' y='248' font-size='11' fill='#57606a'>9 脱水</text>
+<text x='291' y='200' font-size='11' fill='#57606a'>10 水和</text>
+<text x='172' y='356' text-anchor='middle' font-size='11' fill='#57606a'>6 CO₂固定</text>
+<text x='228' y='118' text-anchor='middle' font-size='11' fill='#57606a'>11 切断</text>
+</g>
+<text x='24' y='72' font-size='13' font-weight='600' fill='#1f2328'>① アセチルCoA経路</text>
+<text x='24' y='452' fill='#1f2328'>Weissら 2016：LUCAの遺伝子の推定</text>
+<text x='24' y='470' fill='#57606a'>要旨はTCA回路の反応に触れていない</text>
+<text x='388' y='72' font-size='13' font-weight='600' fill='#1f2328'>② アセチルCoA経路＋馬蹄形</text>
+<text x='388' y='452' fill='#1f2328'>Martin 2020：初期の炭素代謝の提案</text>
+<text x='388' y='470' fill='#57606a'>回路は、のちに細菌で閉じたとみる</text>
+<text x='24' y='520' font-size='13' font-weight='600' fill='#1f2328'>③ 2つの経路がつながった網目</text>
+<text x='24' y='900' fill='#1f2328'>Braakman &amp; Smith 2012：代謝と系統の復元</text>
+<text x='24' y='918' fill='#57606a'>アセチルCoAの供給口が2つある</text>
+<text x='388' y='520' font-size='13' font-weight='600' fill='#1f2328'>④ 可逆的なTCA回路</text>
+<text x='388' y='900' fill='#1f2328'>Nunouraら 2018：逆TCA回路の祖先型の提案</text>
+<text x='388' y='918' fill='#57606a'>11はクエン酸シンターゼの逆反応で進む</text>
+<text x='24' y='968' font-size='13' font-weight='600' fill='#1f2328'>⑤ アセチルCoA経路＋TCA回路の多く</text>
+<text x='24' y='1348' fill='#1f2328'>Moodyら 2024：LUCAの遺伝子の推定</text>
+<text x='24' y='1366' fill='#57606a'>11の酵素は、どの型も確率0.5未満</text>
+<text x='412' y='1040' font-size='13' font-weight='600' fill='#1f2328'>色の意味</text>
+<path d='M412 1072H460' fill='none' stroke='#0969da' stroke-width='2.5' stroke-dasharray='none' marker-end='url(#on-arrow)'/>
+<text x='474' y='1076' fill='#1f2328'>その説が含める反応</text>
+<text x='474' y='1094' fill='#57606a'>⑤では、酵素の存在確率が0.75以上</text>
+<path d='M412 1128H460' fill='none' stroke='#9a6700' stroke-width='2' stroke-dasharray='7 3' marker-end='url(#mid-arrow)'/>
+<text x='474' y='1132' fill='#1f2328'>⑤だけで使う、支持が中程度の反応</text>
+<text x='474' y='1150' fill='#57606a'>確率0.5以上、または一部の段階が弱い</text>
+<path d='M412 1184H460' fill='none' stroke='#8c959f' stroke-width='1' stroke-dasharray='2 3' marker-end='url(#off-arrow)'/>
+<text x='474' y='1188' fill='#1f2328'>含めない、または触れていない反応</text>
+<text x='474' y='1206' fill='#57606a'>⑤では、確率0.5未満</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0MzBmOWVhNi03YTMwLTQwMmEtODcwOS05YTE5OGRlNGEwYTIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaBRXm048cOjI5GululzIjp8AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplNDg3NjIwMi04YzM1LTRhMDktOTc4ZS00ODRhNDdhYjg1NGFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoVDXubdOB0h/JXKYjZwqhQAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggevMpYgx5iiEHZWBKw+ne1nfmlO0aaCDhfBDcHpe6Z/GkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaEU9bAqGjRCoDcwbNLOOlI8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIOueJgvCZ8IY6qycmwYTPyD/euyvTOdYdteBczOXjhljZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GXU3Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjQzMGY5ZWE2LTdhMzAtNDAyYS04NzA5LTlhMTk4ZGU0YTBhMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjY2ZTkzYjk2LTk4ZWMtNDRkOS1iYWM1LTY3M2VmMWJkZjY3ZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB68yliDHmKIQdlYErD6d7Wd+aU7RpoIOF8ENwel7pn8aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggjJdmexVw6/J6sA9h1Epuq27qGxiBtPipaQKtzIPF9WqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg9APiBSqCzbTyBWZiJy8aMCfrip34fbDe3Ymfwi3Y9Qt0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEfKj+V4CO4EWXjWZqB4hQiIyWpVOiYnpscZwa9y6ylLQLcF8haFxIYm7VeDdx9iX8o6d3xeeupPxqC3LFCcZQo=</c2pa:manifest></metadata></svg>
